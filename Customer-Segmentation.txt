@@ -1,0 +1,3 @@
+Customer Segmentation using K-Means Clustering
+
+A machine learning project that uses the K-Means clustering algorithm to group customers based on their annual income and spending scores. The project identifies distinct customer segments and visualizes their characteristics using Tableau dashboards to support data-driven business decisions.
